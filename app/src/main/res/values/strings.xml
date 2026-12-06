@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">DRIVE BEE CABS</string>
+    <string name="brand_company">DRIVE BEE CABS</string>
+    <string name="brand_tagline">Tamil Nadu Executive Mobility</string>
+    <string name="service_region">Tamil Nadu</string>
+    <string name="nav_book">Book Ride</string>
+    <string name="nav_map">Map</string>
+    <string name="nav_tariff">Tariff</string>
+    <string name="nav_rewards">Rewards</string>
+    <string name="book_now">Book Now</string>
+    <string name="send_whatsapp">Send via WhatsApp</string>
+    <string name="use_gps_pickup">Use My GPS</string>
+</resources>
